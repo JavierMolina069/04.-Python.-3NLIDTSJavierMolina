@@ -1,0 +1,14 @@
+Nombres: Javier
+Apellidos: Molina
+Edad: 19
+Estatura: 1.72m
+Telefono: 9614580061
+Genero: Masculino
+
+Nombres: oscar
+Apellidos: mazariegos
+Edad: 19
+Estatura: 1.75m
+Telefono: 9652552506
+Genero: Masculino
+
