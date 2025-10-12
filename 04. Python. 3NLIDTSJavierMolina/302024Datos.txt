@@ -40,3 +40,10 @@ Estatura: 1.64
 Teléfono: 9610987654
 Género: Mujer
 
+Nombres: Dariana
+Apellidos: Morales
+Edad: 20
+Estatura: 1.60
+Teléfono: 9614568902
+Género: Mujer
+
