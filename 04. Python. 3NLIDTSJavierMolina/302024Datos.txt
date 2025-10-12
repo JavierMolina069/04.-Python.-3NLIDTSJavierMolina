@@ -12,3 +12,31 @@ Estatura: 1.75m
 Telefono: 9652552506
 Genero: Masculino
 
+Nombres: Javier
+Apellidos: Molina
+Edad: 19 a�os
+Estatura: 1.72m
+Telefono: 9614580061
+Genero: Masculino
+
+Nombres:   4884
+Apellidos: 3838
+Edad: diwdniw
+Estatura: hed
+Telefono: jscjw
+Genero: Masculino
+
+Nombres: Karen
+Apellidos: Trujillo
+Edad: 30
+Estatura: 1.56
+Teléfono: 9612345678
+Género: Mujer
+
+Nombres: Mairalix
+Apellidos: Torija
+Edad: 20
+Estatura: 1.64
+Teléfono: 9610987654
+Género: Mujer
+
